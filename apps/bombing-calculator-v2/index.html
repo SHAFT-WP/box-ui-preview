@@ -96,13 +96,9 @@
           <input name="rollInG" type="number" value="4" min="1.01" max="9" step="0.1">
         </label>
 
-        <label>Wind Direction FROM (°)
-          <input name="windDirectionDeg" type="number" value="0" step="1">
-        </label>
-
-        <label>Wind Speed (kt)
-          <input name="windSpeedKt" type="number" value="0" min="0" step="1">
-        </label>
+        <!-- Wind disabled in the FE (owner 2026-12-04): calm, sent as 0. -->
+        <input name="windDirectionDeg" type="hidden" value="0">
+        <input name="windSpeedKt" type="hidden" value="0">
 
         <label>Solve Mode
           <select name="solveMode">
